@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+  min-height: 100vh;
+  padding: 30px 8%;
+  border-bottom: 1px solid #000;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav h2 {
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav a {
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.nav a:hover {
+  border-bottom: 1px solid #000;
+}
+
+.hero {
+  margin-top: 140px;
+}
+
+.subtitulo {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: 80px;
+  line-height: 0.95;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.descripcion {
+  max-width: 550px;
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.seccion {
+  padding: 90px 8%;
+  border-bottom: 1px solid #000;
+}
+
+.seccion span {
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.seccion h2 {
+  font-size: 42px;
+  font-weight: 400;
+  margin: 20px 0;
+  text-transform: uppercase;
+}
+
+.seccion p {
+  max-width: 800px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.lista {
+  list-style: none;
+  font-size: 18px;
+  line-height: 2;
+}
+
+.lista li {
+  border-bottom: 1px solid #000;
+  padding: 8px 0;
+}
+
+.proyectos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: #000;
+  margin-top: 40px;
+}
+
+.proyectos article {
+  background: #fff;
+  padding: 40px;
+  min-height: 260px;
+}
+
+.proyectos h3 {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.proyectos p {
+  font-size: 16px;
+}
+
+.proyectos a {
+  display: inline-block;
+  margin-top: 30px;
+  color: #000;
+  text-decoration: none;
+  border-bottom: 1px solid #000;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.proyectos article:hover {
+  background: #000;
+  color: #fff;
+}
+
+.proyectos article:hover a {
+  color: #fff;
+  border-bottom: 1px solid #fff;
+}
+
+.contacto p {
+  margin-bottom: 10px;
+}
+
+footer {
+  padding: 30px 8%;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .grid,
+  .proyectos {
+    grid-template-columns: 1fr;
+  }
+
+  .seccion {
+    padding: 60px 6%;
+  }
+}
